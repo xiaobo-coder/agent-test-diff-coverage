@@ -1,0 +1,36 @@
+{
+ "Claude_Code": {
+  "prs": 59,
+  "repos": 33,
+  "merged": 34
+ },
+ "Cursor": {
+  "prs": 101,
+  "repos": 32,
+  "merged": 62
+ },
+ "Devin": {
+  "prs": 507,
+  "repos": 37,
+  "merged": 128
+ },
+ "OpenAI_Codex": {
+  "prs": 1023,
+  "repos": 142,
+  "merged": 847
+ },
+ "total": {
+  "prs": 1690,
+  "repos": 227
+ },
+ "sample": {
+  "repos": 200,
+  "prs": 325,
+  "by_agent": {
+   "Claude_Code": 44,
+   "OpenAI_Codex": 170,
+   "Cursor": 48,
+   "Devin": 63
+  }
+ }
+}

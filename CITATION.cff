@@ -1,0 +1,44 @@
+cff-version: 1.2.0
+message: "If you use this package, please cite it as below."
+title: "Do Agent-Written Tests Test the Change? A Diff-Coverage Replication Study: Replication package"
+type: software
+authors:
+  - family-names: Chen
+    given-names: Xiaobo
+    affiliation: "University of Massachusetts Amherst"
+    orcid: "https://orcid.org/0009-0008-7235-6205"
+repository-code: "https://github.com/xiaobo-coder/agent-test-diff-coverage"
+url: "https://github.com/xiaobo-coder/agent-test-diff-coverage"
+license: MIT
+version: "1.0.0"
+date-released: 2026-12-04
+keywords:
+  - coding agents
+  - pull requests
+  - diff coverage
+  - test adequacy
+  - replication
+  - mining software repositories
+preferred-citation:
+  type: article
+  title: "Do Agent-Written Tests Test the Change? A Diff-Coverage Replication Study"
+  authors:
+    - family-names: Chen
+      given-names: Xiaobo
+      orcid: "https://orcid.org/0009-0008-7235-6205"
+  year: 2026
+  repository-code: "https://github.com/xiaobo-coder/agent-test-diff-coverage"
+references:
+  - type: article
+    title: "The Rise of AI Teammates in Software Engineering (SE) 3.0: How Autonomous Coding Agents Are Reshaping Software Engineering"
+    authors:
+      - family-names: Li
+        given-names: Hao
+      - family-names: Zhang
+        given-names: Haoxiang
+      - family-names: Hassan
+        given-names: Ahmed E.
+    year: 2025
+    identifiers:
+      - type: other
+        value: "arXiv:2507.15003"

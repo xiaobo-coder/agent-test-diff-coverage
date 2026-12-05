@@ -1,0 +1,1523 @@
+{
+ "a3158615630": {
+  "pytest_cov": true,
+  "xdist": true,
+  "addopts": "",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/PrefectHQ__fastmcp__a3158615630",
+  "tracer_risk": false
+ },
+ "a3245809034": {
+  "pytest_cov": true,
+  "xdist": true,
+  "addopts": "",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/PrefectHQ__fastmcp__a3245809034",
+  "tracer_risk": false
+ },
+ "a3070887119": {
+  "pytest_cov": true,
+  "xdist": true,
+  "addopts": "",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/PrefectHQ__fastmcp",
+  "tracer_risk": false
+ },
+ "a3070915829": {
+  "pytest_cov": true,
+  "xdist": true,
+  "addopts": "",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/PrefectHQ__fastmcp",
+  "tracer_risk": false
+ },
+ "h_PrefectHQ__fastmcp_1224": {
+  "pytest_cov": true,
+  "xdist": true,
+  "addopts": "",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/PrefectHQ__fastmcp__h_PrefectHQ__fastmcp_1224",
+  "tracer_risk": false
+ },
+ "h_PrefectHQ__fastmcp_1199": {
+  "pytest_cov": true,
+  "xdist": true,
+  "addopts": "",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/PrefectHQ__fastmcp__h_PrefectHQ__fastmcp_1199",
+  "tracer_risk": false
+ },
+ "a3240533897": {
+  "pytest_cov": false,
+  "xdist": false,
+  "addopts": "",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/567-labs__instructor",
+  "tracer_risk": false
+ },
+ "a3189083580": {
+  "pytest_cov": false,
+  "xdist": false,
+  "addopts": "",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/567-labs__instructor",
+  "tracer_risk": false
+ },
+ "a3196526840": {
+  "pytest_cov": false,
+  "xdist": false,
+  "addopts": "",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/567-labs__instructor",
+  "tracer_risk": false
+ },
+ "a3210213419": {
+  "pytest_cov": false,
+  "xdist": false,
+  "addopts": "",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/567-labs__instructor",
+  "tracer_risk": false
+ },
+ "a3105351368": {
+  "pytest_cov": false,
+  "xdist": false,
+  "addopts": "",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/appknox__pyaxmlparser",
+  "tracer_risk": false
+ },
+ "a3108695623": {
+  "pytest_cov": false,
+  "xdist": false,
+  "addopts": "",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/appknox__pyaxmlparser",
+  "tracer_risk": false
+ },
+ "a3131698049": {
+  "pytest_cov": false,
+  "xdist": false,
+  "addopts": "",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/BerriAI__litellm",
+  "tracer_risk": false
+ },
+ "a3225638345": {
+  "pytest_cov": false,
+  "xdist": false,
+  "addopts": "",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/BerriAI__litellm__a3225638345",
+  "tracer_risk": false
+ },
+ "a3122927885": {
+  "pytest_cov": false,
+  "xdist": false,
+  "addopts": "",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/BerriAI__litellm",
+  "tracer_risk": false
+ },
+ "a3276001830": {
+  "pytest_cov": false,
+  "xdist": false,
+  "addopts": "",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/BerriAI__litellm",
+  "tracer_risk": false
+ },
+ "h_BerriAI__litellm_13545": {
+  "pytest_cov": false,
+  "xdist": false,
+  "addopts": "",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/BerriAI__litellm__h_BerriAI__litellm_13545",
+  "tracer_risk": false
+ },
+ "h_BerriAI__litellm_13261": {
+  "pytest_cov": false,
+  "xdist": false,
+  "addopts": "",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/BerriAI__litellm__h_BerriAI__litellm_13261",
+  "tracer_risk": false
+ },
+ "a3029863949": {
+  "pytest_cov": true,
+  "xdist": false,
+  "addopts": "",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/reflex-dev__reflex",
+  "tracer_risk": false
+ },
+ "a3220799500": {
+  "pytest_cov": true,
+  "xdist": false,
+  "addopts": "",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/reflex-dev__reflex",
+  "tracer_risk": false
+ },
+ "h_reflex-dev__reflex_5584": {
+  "pytest_cov": true,
+  "xdist": false,
+  "addopts": "",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/reflex-dev__reflex",
+  "tracer_risk": false
+ },
+ "a3246950577": {
+  "pytest_cov": true,
+  "xdist": true,
+  "addopts": "-r aR",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/pdm-project__pdm",
+  "tracer_risk": false
+ },
+ "a3201407554": {
+  "pytest_cov": false,
+  "xdist": true,
+  "addopts": "--basetemp=/tmp/pytest",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/ucbepic__docetl",
+  "tracer_risk": false
+ },
+ "a3203387779": {
+  "pytest_cov": false,
+  "xdist": true,
+  "addopts": "--basetemp=/tmp/pytest",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/ucbepic__docetl",
+  "tracer_risk": false
+ },
+ "h_ucbepic__docetl_389": {
+  "pytest_cov": false,
+  "xdist": true,
+  "addopts": "--basetemp=/tmp/pytest",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/ucbepic__docetl",
+  "tracer_risk": false
+ },
+ "a2917997768": {
+  "pytest_cov": true,
+  "xdist": false,
+  "addopts": "--tb=short -p no:warnings --import-mode=importlib --ignore=tests/integration",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/AgentOps-AI__agentops",
+  "tracer_risk": false
+ },
+ "a3147243273": {
+  "pytest_cov": true,
+  "xdist": false,
+  "addopts": "--tb=short -p no:warnings --import-mode=importlib --ignore=tests/integration",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/AgentOps-AI__agentops",
+  "tracer_risk": false
+ },
+ "a3164250713": {
+  "pytest_cov": false,
+  "xdist": false,
+  "addopts": "-v\n--strict-markers\n--tb=short",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/BeehiveInnovations__pal-mcp-server",
+  "tracer_risk": false
+ },
+ "h_BeehiveInnovations__pal-mcp-server_117": {
+  "pytest_cov": false,
+  "xdist": false,
+  "addopts": "-v\n--strict-markers\n--tb=short",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/BeehiveInnovations__pal-mcp-server",
+  "tracer_risk": false
+ },
+ "h_BeehiveInnovations__pal-mcp-server_89": {
+  "pytest_cov": false,
+  "xdist": false,
+  "addopts": "-v\n--strict-markers\n--tb=short",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/BeehiveInnovations__pal-mcp-server",
+  "tracer_risk": false
+ },
+ "a3207071991": {
+  "pytest_cov": false,
+  "xdist": true,
+  "addopts": "-svx --strict-markers --tb=short --dist=loadscope",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/browser-use__browser-use",
+  "tracer_risk": false
+ },
+ "a3233722470": {
+  "pytest_cov": false,
+  "xdist": false,
+  "addopts": "",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/PromtEngineer__localGPT",
+  "tracer_risk": false
+ },
+ "a3133544722": {
+  "pytest_cov": false,
+  "xdist": false,
+  "addopts": "",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/meilisearch__meilisearch-mcp",
+  "tracer_risk": false
+ },
+ "a3097273504": {
+  "pytest_cov": false,
+  "xdist": false,
+  "addopts": "",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/meilisearch__meilisearch-mcp",
+  "tracer_risk": false
+ },
+ "a3097537121": {
+  "pytest_cov": false,
+  "xdist": false,
+  "addopts": "",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/meilisearch__meilisearch-mcp",
+  "tracer_risk": false
+ },
+ "a2855657962": {
+  "pytest_cov": false,
+  "xdist": false,
+  "addopts": "",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/crewAIInc__crewAI",
+  "tracer_risk": false
+ },
+ "a2870333037": {
+  "pytest_cov": false,
+  "xdist": false,
+  "addopts": "",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/crewAIInc__crewAI",
+  "tracer_risk": false
+ },
+ "h_crewAIInc__crewAI_2211": {
+  "pytest_cov": false,
+  "xdist": false,
+  "addopts": "",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/crewAIInc__crewAI",
+  "tracer_risk": false
+ },
+ "h_crewAIInc__crewAI_2428": {
+  "pytest_cov": false,
+  "xdist": false,
+  "addopts": "",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/crewAIInc__crewAI",
+  "tracer_risk": false
+ },
+ "h_jaseci-labs__jaseci_1928": {
+  "pytest_cov": false,
+  "xdist": false,
+  "addopts": "",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/jaseci-labs__jaseci",
+  "tracer_risk": false
+ },
+ "a3107321792": {
+  "pytest_cov": true,
+  "xdist": false,
+  "addopts": "-v --strict-markers --strict-config --tb=short \n-v\n--strict-markers\n--strict-config\n--tb=short\n--cov=ocode_python\n--cov-report=term-missing\n--cov-report=html:htmlcov\n--cov-report=xml",
+  "cov_in_addopts": true,
+  "n_in_addopts": false,
+  "env": "envs_v2/haasonsaas__ocode",
+  "tracer_risk": true
+ },
+ "a3125528922": {
+  "pytest_cov": false,
+  "xdist": false,
+  "addopts": "",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/openai__openai-agents-python",
+  "tracer_risk": false
+ },
+ "h_openai__openai-agents-python_766": {
+  "pytest_cov": false,
+  "xdist": false,
+  "addopts": "",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/openai__openai-agents-python",
+  "tracer_risk": false
+ },
+ "h_openai__openai-agents-python_920": {
+  "pytest_cov": false,
+  "xdist": false,
+  "addopts": "",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/openai__openai-agents-python__h_openai__openai-agents-python_920",
+  "tracer_risk": false
+ },
+ "a3241545126": {
+  "pytest_cov": false,
+  "xdist": false,
+  "addopts": "--benchmark-disable --benchmark-warmup=on --doctest-modules",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/numbagg__numbagg",
+  "tracer_risk": false
+ },
+ "h_numbagg__numbagg_378": {
+  "pytest_cov": false,
+  "xdist": false,
+  "addopts": "--benchmark-disable --benchmark-warmup=on --doctest-modules",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/numbagg__numbagg",
+  "tracer_risk": false
+ },
+ "h_langflow-ai__langflow_9098": {
+  "pytest_cov": true,
+  "xdist": true,
+  "addopts": "",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/langflow-ai__langflow__h_langflow-ai__langflow_9098",
+  "tracer_risk": false
+ },
+ "a3128323175": {
+  "pytest_cov": false,
+  "xdist": false,
+  "addopts": "",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/alirezamika__autoscraper",
+  "tracer_risk": false
+ },
+ "a3128384814": {
+  "pytest_cov": false,
+  "xdist": false,
+  "addopts": "",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/alirezamika__autoscraper",
+  "tracer_risk": false
+ },
+ "a3116577999": {
+  "pytest_cov": false,
+  "xdist": false,
+  "addopts": "",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/HumanSignal__label-studio",
+  "tracer_risk": false
+ },
+ "a3073366995": {
+  "pytest_cov": false,
+  "xdist": false,
+  "addopts": "",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/evandempsey__fp-growth",
+  "tracer_risk": false
+ },
+ "a3073458983": {
+  "pytest_cov": false,
+  "xdist": false,
+  "addopts": "",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/evandempsey__fp-growth",
+  "tracer_risk": false
+ },
+ "a3204875895": {
+  "pytest_cov": false,
+  "xdist": false,
+  "addopts": "",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/davide97l__ai-video-generator",
+  "tracer_risk": false
+ },
+ "a2976324699": {
+  "pytest_cov": false,
+  "xdist": false,
+  "addopts": "",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/digitaldemocracy2030__kouchou-ai",
+  "tracer_risk": false
+ },
+ "a3129032116": {
+  "pytest_cov": true,
+  "xdist": true,
+  "addopts": "-n auto",
+  "cov_in_addopts": false,
+  "n_in_addopts": true,
+  "env": "envs_v2/Kiln-AI__Kiln",
+  "tracer_risk": true
+ },
+ "a3275308801": {
+  "pytest_cov": true,
+  "xdist": true,
+  "addopts": "-n auto",
+  "cov_in_addopts": false,
+  "n_in_addopts": true,
+  "env": "envs_v2/Kiln-AI__Kiln",
+  "tracer_risk": true
+ },
+ "h_Kiln-AI__Kiln_456": {
+  "pytest_cov": true,
+  "xdist": true,
+  "addopts": "-n auto",
+  "cov_in_addopts": false,
+  "n_in_addopts": true,
+  "env": "envs_v2/Kiln-AI__Kiln",
+  "tracer_risk": true
+ },
+ "a3165310664": {
+  "pytest_cov": true,
+  "xdist": false,
+  "addopts": "",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/sooperset__mcp-atlassian",
+  "tracer_risk": false
+ },
+ "h_sooperset__mcp-atlassian_585": {
+  "pytest_cov": true,
+  "xdist": false,
+  "addopts": "",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/sooperset__mcp-atlassian",
+  "tracer_risk": false
+ },
+ "h_sooperset__mcp-atlassian_512": {
+  "pytest_cov": true,
+  "xdist": false,
+  "addopts": "",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/sooperset__mcp-atlassian",
+  "tracer_risk": false
+ },
+ "a3264933329": {
+  "pytest_cov": true,
+  "xdist": false,
+  "addopts": "",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/milvus-io__pymilvus",
+  "tracer_risk": false
+ },
+ "h_milvus-io__pymilvus_2938": {
+  "pytest_cov": true,
+  "xdist": false,
+  "addopts": "",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/milvus-io__pymilvus",
+  "tracer_risk": false
+ },
+ "a3119239409": {
+  "pytest_cov": false,
+  "xdist": false,
+  "addopts": "",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/princeton-pli__hal-harness",
+  "tracer_risk": false
+ },
+ "h_MervinPraison__PraisonAI_604": {
+  "pytest_cov": true,
+  "xdist": false,
+  "addopts": "",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/MervinPraison__PraisonAI",
+  "tracer_risk": false
+ },
+ "a2971914575": {
+  "pytest_cov": false,
+  "xdist": false,
+  "addopts": "-q -m 'not slow'",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/ag2ai__fastagency",
+  "tracer_risk": false
+ },
+ "h_ag2ai__fastagency_671": {
+  "pytest_cov": false,
+  "xdist": false,
+  "addopts": "-q -m 'not slow'",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/ag2ai__fastagency",
+  "tracer_risk": false
+ },
+ "h_dlt-hub__dlt_2744": {
+  "pytest_cov": false,
+  "xdist": false,
+  "addopts": "-v --showlocals --durations 10",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/dlt-hub__dlt",
+  "tracer_risk": false
+ },
+ "a3135266974": {
+  "pytest_cov": true,
+  "xdist": false,
+  "addopts": "--doctest-modules -v",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/bayesianbandits__bayesianbandits",
+  "tracer_risk": false
+ },
+ "a3128646283": {
+  "pytest_cov": false,
+  "xdist": false,
+  "addopts": "",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/wvlet__wvlet",
+  "tracer_risk": false
+ },
+ "a3149341709": {
+  "pytest_cov": true,
+  "xdist": false,
+  "addopts": "-vvv -rfEs -s --durations=5 --cov=./sentry_sdk --cov-branch --cov-report= --tb=short --junitxml=.junitxml",
+  "cov_in_addopts": true,
+  "n_in_addopts": false,
+  "env": "envs_v2/getsentry__sentry-python",
+  "tracer_risk": true
+ },
+ "a3248210397": {
+  "pytest_cov": false,
+  "xdist": false,
+  "addopts": "",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/pathintegral-institute__mcpm.sh",
+  "tracer_risk": false
+ },
+ "a3161165045": {
+  "pytest_cov": true,
+  "xdist": false,
+  "addopts": "--cov=whispr",
+  "cov_in_addopts": true,
+  "n_in_addopts": false,
+  "env": "envs_v2/cybrota__whispr",
+  "tracer_risk": true
+ },
+ "a3241840766": {
+  "pytest_cov": true,
+  "xdist": false,
+  "addopts": "--strict-markers --tb=short -ra --quiet",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/PrimeIntellect-ai__verifiers",
+  "tracer_risk": false
+ },
+ "a3201813962": {
+  "pytest_cov": true,
+  "xdist": false,
+  "addopts": "",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/PrimeIntellect-ai__verifiers",
+  "tracer_risk": false
+ },
+ "h_PrimeIntellect-ai__verifiers_213": {
+  "pytest_cov": true,
+  "xdist": false,
+  "addopts": "--strict-markers --tb=short -ra --quiet",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/PrimeIntellect-ai__verifiers",
+  "tracer_risk": false
+ },
+ "h_PrimeIntellect-ai__verifiers_196": {
+  "pytest_cov": true,
+  "xdist": false,
+  "addopts": "--strict-markers --tb=short -ra --quiet",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/PrimeIntellect-ai__verifiers",
+  "tracer_risk": false
+ },
+ "a3006745114": {
+  "pytest_cov": false,
+  "xdist": false,
+  "addopts": "",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/vladfi1__slippi-ai",
+  "tracer_risk": false
+ },
+ "a3270636254": {
+  "pytest_cov": false,
+  "xdist": false,
+  "addopts": "",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/sunbeam-labs__sunbeam",
+  "tracer_risk": false
+ },
+ "a3226257632": {
+  "pytest_cov": false,
+  "xdist": false,
+  "addopts": "",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/kyegomez__swarms",
+  "tracer_risk": false
+ },
+ "h_kyegomez__swarms_987": {
+  "pytest_cov": false,
+  "xdist": false,
+  "addopts": "",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/kyegomez__swarms__h_kyegomez__swarms_987",
+  "tracer_risk": false
+ },
+ "a2889835337": {
+  "pytest_cov": false,
+  "xdist": false,
+  "addopts": "",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/mrwadams__stride-gpt",
+  "tracer_risk": false
+ },
+ "a2889875255": {
+  "pytest_cov": false,
+  "xdist": false,
+  "addopts": "",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/mrwadams__stride-gpt",
+  "tracer_risk": false
+ },
+ "a3074968173": {
+  "pytest_cov": false,
+  "xdist": true,
+  "addopts": "",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/econ-ark__HARK",
+  "tracer_risk": false
+ },
+ "h_econ-ark__HARK_1553": {
+  "pytest_cov": false,
+  "xdist": true,
+  "addopts": "",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/econ-ark__HARK",
+  "tracer_risk": false
+ },
+ "h_mlflow__mlflow_17287": {
+  "pytest_cov": true,
+  "xdist": false,
+  "addopts": "-p no:legacypath --strict-markers --color=yes --durations=10 --showlocals -v",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/mlflow__mlflow",
+  "tracer_risk": false
+ },
+ "h_mlflow__mlflow_17290": {
+  "pytest_cov": true,
+  "xdist": false,
+  "addopts": "-p no:legacypath --strict-markers --color=yes --durations=10 --showlocals -v --import-mode=importlib",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/mlflow__mlflow__h_mlflow__mlflow_17290",
+  "tracer_risk": false
+ },
+ "h_crewAIInc__crewAI-tools_285": {
+  "pytest_cov": false,
+  "xdist": false,
+  "addopts": "",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/crewAIInc__crewAI-tools",
+  "tracer_risk": false
+ },
+ "a3149101873": {
+  "pytest_cov": false,
+  "xdist": false,
+  "addopts": "",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/swarmzero__swarmzero",
+  "tracer_risk": false
+ },
+ "a3158030994": {
+  "pytest_cov": false,
+  "xdist": false,
+  "addopts": "",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/swarmzero__swarmzero",
+  "tracer_risk": false
+ },
+ "h_swarmzero__swarmzero_41": {
+  "pytest_cov": false,
+  "xdist": false,
+  "addopts": "",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/swarmzero__swarmzero__h_swarmzero__swarmzero_41",
+  "tracer_risk": false
+ },
+ "h_swarmzero__swarmzero_39": {
+  "pytest_cov": false,
+  "xdist": false,
+  "addopts": "",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/swarmzero__swarmzero__h_swarmzero__swarmzero_39",
+  "tracer_risk": false
+ },
+ "a3257359947": {
+  "pytest_cov": true,
+  "xdist": false,
+  "addopts": "--cov=src --cov-report=term-missing",
+  "cov_in_addopts": true,
+  "n_in_addopts": false,
+  "env": "envs_v2/pab1it0__prometheus-mcp-server",
+  "tracer_risk": true
+ },
+ "h_pab1it0__prometheus-mcp-server_42": {
+  "pytest_cov": true,
+  "xdist": false,
+  "addopts": "--cov=src --cov-report=term-missing",
+  "cov_in_addopts": true,
+  "n_in_addopts": false,
+  "env": "envs_v2/pab1it0__prometheus-mcp-server",
+  "tracer_risk": true
+ },
+ "a3046855721": {
+  "pytest_cov": false,
+  "xdist": true,
+  "addopts": "",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/neondatabase__appdotbuild-agent",
+  "tracer_risk": false
+ },
+ "a3046990908": {
+  "pytest_cov": false,
+  "xdist": true,
+  "addopts": "",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/neondatabase__appdotbuild-agent",
+  "tracer_risk": false
+ },
+ "h_neondatabase__appdotbuild-agent_179": {
+  "pytest_cov": false,
+  "xdist": true,
+  "addopts": "",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/neondatabase__appdotbuild-agent",
+  "tracer_risk": false
+ },
+ "a2773911009": {
+  "pytest_cov": false,
+  "xdist": false,
+  "addopts": "",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/bespokelabsai__curator__a2773911009",
+  "tracer_risk": false
+ },
+ "h_bespokelabsai__curator_272": {
+  "pytest_cov": false,
+  "xdist": false,
+  "addopts": "",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/bespokelabsai__curator__h_bespokelabsai__curator_272",
+  "tracer_risk": false
+ },
+ "a3249805995": {
+  "pytest_cov": true,
+  "xdist": false,
+  "addopts": "",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/robinhenry__gym-anm",
+  "tracer_risk": false
+ },
+ "a3256172444": {
+  "pytest_cov": true,
+  "xdist": true,
+  "addopts": "--cov-config=pyproject.toml --cov=holmes -rs --tb=short --durations=10",
+  "cov_in_addopts": true,
+  "n_in_addopts": false,
+  "env": "envs_v2/HolmesGPT__holmesgpt",
+  "tracer_risk": true
+ },
+ "h_HolmesGPT__holmesgpt_653": {
+  "pytest_cov": true,
+  "xdist": true,
+  "addopts": "--cov-config=pyproject.toml --cov=holmes -rs --tb=short --durations=10",
+  "cov_in_addopts": true,
+  "n_in_addopts": false,
+  "env": "envs_v2/HolmesGPT__holmesgpt",
+  "tracer_risk": true
+ },
+ "h_HolmesGPT__holmesgpt_851": {
+  "pytest_cov": true,
+  "xdist": true,
+  "addopts": "--cov-config=pyproject.toml --cov=holmes -rs --tb=short --durations=10",
+  "cov_in_addopts": true,
+  "n_in_addopts": false,
+  "env": "envs_v2/HolmesGPT__holmesgpt",
+  "tracer_risk": true
+ },
+ "h_Netflix__metaflow_2447": {
+  "pytest_cov": false,
+  "xdist": false,
+  "addopts": "",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/Netflix__metaflow",
+  "tracer_risk": false
+ },
+ "a3075116237": {
+  "pytest_cov": false,
+  "xdist": false,
+  "addopts": "",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/briangu__klongpy",
+  "tracer_risk": false
+ },
+ "h_briangu__klongpy_23": {
+  "pytest_cov": false,
+  "xdist": false,
+  "addopts": "",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/briangu__klongpy",
+  "tracer_risk": false
+ },
+ "a3111420697": {
+  "pytest_cov": false,
+  "xdist": false,
+  "addopts": "",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/fishaudio__fish-speech",
+  "tracer_risk": false
+ },
+ "h_ag2ai__ag2_1086": {
+  "pytest_cov": true,
+  "xdist": false,
+  "addopts": "--cov=autogen --cov-append --cov-branch --cov-report=xml -m \"not conda\"",
+  "cov_in_addopts": true,
+  "n_in_addopts": false,
+  "env": "envs_v2/ag2ai__ag2",
+  "tracer_risk": true
+ },
+ "h_ag2ai__ag2_924": {
+  "pytest_cov": true,
+  "xdist": false,
+  "addopts": "--cov=. --cov-append --cov-branch --cov-report=xml -m \"not conda\"",
+  "cov_in_addopts": true,
+  "n_in_addopts": false,
+  "env": "envs_v2/ag2ai__ag2",
+  "tracer_risk": true
+ },
+ "a3151744953": {
+  "pytest_cov": true,
+  "xdist": false,
+  "addopts": "",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/mistralai__mistral-common",
+  "tracer_risk": false
+ },
+ "h_mistralai__mistral-common_111": {
+  "pytest_cov": true,
+  "xdist": false,
+  "addopts": "",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/mistralai__mistral-common",
+  "tracer_risk": false
+ },
+ "h_mistralai__mistral-common_119": {
+  "pytest_cov": true,
+  "xdist": false,
+  "addopts": "",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/mistralai__mistral-common__h_mistralai__mistral-common_119",
+  "tracer_risk": false
+ },
+ "a3006276172": {
+  "pytest_cov": true,
+  "xdist": false,
+  "addopts": "",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/tumf__mcp-text-editor",
+  "tracer_risk": false
+ },
+ "h_DannyMac180__meta-agent_194": {
+  "pytest_cov": true,
+  "xdist": false,
+  "addopts": "-p no:anyio",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/DannyMac180__meta-agent",
+  "tracer_risk": false
+ },
+ "h_DannyMac180__meta-agent_186": {
+  "pytest_cov": true,
+  "xdist": false,
+  "addopts": "-p no:anyio",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/DannyMac180__meta-agent",
+  "tracer_risk": false
+ },
+ "a2770724281": {
+  "pytest_cov": true,
+  "xdist": false,
+  "addopts": "-ra -q -v --ignore tests/_cli/ipynb_data --ignore tests/_ast/codegen_data --ignore tests/_ast/app_data",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/marimo-team__marimo",
+  "tracer_risk": false
+ },
+ "a2840161375": {
+  "pytest_cov": true,
+  "xdist": false,
+  "addopts": "-ra -q -v --ignore tests/_cli/ipynb_data --ignore tests/_ast/codegen_data --ignore tests/_ast/app_data",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/marimo-team__marimo",
+  "tracer_risk": false
+ },
+ "h_marimo-team__marimo_3753": {
+  "pytest_cov": true,
+  "xdist": false,
+  "addopts": "-ra -q -v --ignore tests/_cli/ipynb_data --ignore tests/_ast/codegen_data --ignore tests/_ast/app_data",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/marimo-team__marimo",
+  "tracer_risk": false
+ },
+ "h_marimo-team__marimo_3930": {
+  "pytest_cov": true,
+  "xdist": false,
+  "addopts": "-ra -q -v --ignore tests/_cli/ipynb_data --ignore tests/_ast/codegen_data --ignore tests/_ast/app_data",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/marimo-team__marimo",
+  "tracer_risk": false
+ },
+ "a3083867045": {
+  "pytest_cov": false,
+  "xdist": false,
+  "addopts": "",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/VerisimilitudeX__DNAnalyzer",
+  "tracer_risk": false
+ },
+ "a3064701818": {
+  "pytest_cov": false,
+  "xdist": false,
+  "addopts": "-rs --strict-markers --timeout=600",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/airbytehq__PyAirbyte",
+  "tracer_risk": false
+ },
+ "a3131148970": {
+  "pytest_cov": false,
+  "xdist": false,
+  "addopts": "-rs --strict-markers --timeout=600 --junit-xml=build/test-results/test-results.xml",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/airbytehq__PyAirbyte",
+  "tracer_risk": false
+ },
+ "h_airbytehq__PyAirbyte_702": {
+  "pytest_cov": false,
+  "xdist": false,
+  "addopts": "-rs --strict-markers --timeout=600 --junit-xml=build/test-results/test-results.xml",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/airbytehq__PyAirbyte",
+  "tracer_risk": false
+ },
+ "a3120421325": {
+  "pytest_cov": false,
+  "xdist": false,
+  "addopts": "",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/ai-forever__gigachat",
+  "tracer_risk": false
+ },
+ "h_ai-forever__gigachat_69": {
+  "pytest_cov": false,
+  "xdist": false,
+  "addopts": "",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/ai-forever__gigachat",
+  "tracer_risk": false
+ },
+ "h_port-labs__ocean_1291": {
+  "pytest_cov": false,
+  "xdist": true,
+  "addopts": "-vv -n auto --durations=10 --color=yes --ignore-glob='./integrations/*' ./port_ocean/tests",
+  "cov_in_addopts": false,
+  "n_in_addopts": true,
+  "env": "envs_v2/port-labs__ocean",
+  "tracer_risk": true
+ },
+ "a3252357857": {
+  "pytest_cov": true,
+  "xdist": false,
+  "addopts": "",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/mahmoud__boltons",
+  "tracer_risk": false
+ },
+ "a3254946775": {
+  "pytest_cov": false,
+  "xdist": false,
+  "addopts": "",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/roeniss__dhlottery-api",
+  "tracer_risk": false
+ },
+ "h_tinygrad__tinygrad_11102": {
+  "pytest_cov": false,
+  "xdist": false,
+  "addopts": "",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/tinygrad__tinygrad",
+  "tracer_risk": false
+ },
+ "a3099415540": {
+  "pytest_cov": true,
+  "xdist": false,
+  "addopts": "--doctest-modules",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/alvinwan__timefhuman",
+  "tracer_risk": false
+ },
+ "a3081497621": {
+  "pytest_cov": true,
+  "xdist": false,
+  "addopts": "--ignore=setup.py --maxfail=1 --capture=sys --cov-report term-missing --cov python_hosts --cov-report xml",
+  "cov_in_addopts": true,
+  "n_in_addopts": false,
+  "env": "envs_v2/jonhadfield__python-hosts",
+  "tracer_risk": true
+ },
+ "a3073913021": {
+  "pytest_cov": false,
+  "xdist": false,
+  "addopts": "",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/smat-dev__jinni",
+  "tracer_risk": false
+ },
+ "a3073952362": {
+  "pytest_cov": false,
+  "xdist": false,
+  "addopts": "",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/smat-dev__jinni",
+  "tracer_risk": false
+ },
+ "a3098163794": {
+  "pytest_cov": true,
+  "xdist": false,
+  "addopts": "--ignore=smoketests --ignore=baseten-inference-client/tests",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/basetenlabs__truss",
+  "tracer_risk": false
+ },
+ "a3081788219": {
+  "pytest_cov": true,
+  "xdist": true,
+  "addopts": "-v",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/wandb__weave",
+  "tracer_risk": false
+ },
+ "a3102336394": {
+  "pytest_cov": true,
+  "xdist": true,
+  "addopts": "-v",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/wandb__weave",
+  "tracer_risk": false
+ },
+ "h_wandb__weave_4691": {
+  "pytest_cov": true,
+  "xdist": true,
+  "addopts": "-v",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/wandb__weave",
+  "tracer_risk": false
+ },
+ "h_wandb__weave_4614": {
+  "pytest_cov": true,
+  "xdist": true,
+  "addopts": "-v",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/wandb__weave",
+  "tracer_risk": false
+ },
+ "a3140248085": {
+  "pytest_cov": false,
+  "xdist": false,
+  "addopts": "",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/arturboyun__AiogramBotTemplate",
+  "tracer_risk": false
+ },
+ "a3115255271": {
+  "pytest_cov": true,
+  "xdist": false,
+  "addopts": "--durations=10 --doctest-modules --showlocals",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/TheAlgorithms__Python_py313",
+  "tracer_risk": false
+ },
+ "a3137587352": {
+  "pytest_cov": true,
+  "xdist": false,
+  "addopts": "",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/astronomer__dag-factory",
+  "tracer_risk": false
+ },
+ "h_astronomer__dag-factory_444": {
+  "pytest_cov": true,
+  "xdist": false,
+  "addopts": "",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/astronomer__dag-factory",
+  "tracer_risk": false
+ },
+ "h_astronomer__dag-factory_452": {
+  "pytest_cov": true,
+  "xdist": false,
+  "addopts": "",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/astronomer__dag-factory",
+  "tracer_risk": false
+ },
+ "h_featureform__enrichmcp_136": {
+  "pytest_cov": true,
+  "xdist": false,
+  "addopts": "--strict-markers --strict-config --verbose --cov=src/enrichmcp --cov-report=term --cov-report=html",
+  "cov_in_addopts": true,
+  "n_in_addopts": false,
+  "env": "envs_v2/featureform__enrichmcp__h_featureform__enrichmcp_136",
+  "tracer_risk": true
+ },
+ "h_featureform__enrichmcp_105": {
+  "pytest_cov": true,
+  "xdist": false,
+  "addopts": "--strict-markers --strict-config --verbose --cov=src/enrichmcp --cov-report=term --cov-report=html",
+  "cov_in_addopts": true,
+  "n_in_addopts": false,
+  "env": "envs_v2/featureform__enrichmcp",
+  "tracer_risk": true
+ },
+ "a3234785818": {
+  "pytest_cov": true,
+  "xdist": false,
+  "addopts": "--color=yes -r a -v -s -W error",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/python-cachier__cachier",
+  "tracer_risk": false
+ },
+ "a3243098553": {
+  "pytest_cov": true,
+  "xdist": false,
+  "addopts": "--color=yes -r a -v -s -W error",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/python-cachier__cachier",
+  "tracer_risk": false
+ },
+ "a3116693250": {
+  "pytest_cov": false,
+  "xdist": false,
+  "addopts": "",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/janbjorge__pgqueuer",
+  "tracer_risk": false
+ },
+ "a3219964130": {
+  "pytest_cov": false,
+  "xdist": false,
+  "addopts": "",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/janbjorge__pgqueuer",
+  "tracer_risk": false
+ },
+ "h_janbjorge__pgqueuer_436": {
+  "pytest_cov": false,
+  "xdist": false,
+  "addopts": "",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/janbjorge__pgqueuer",
+  "tracer_risk": false
+ },
+ "h_janbjorge__pgqueuer_453": {
+  "pytest_cov": false,
+  "xdist": false,
+  "addopts": "",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/janbjorge__pgqueuer",
+  "tracer_risk": false
+ },
+ "a3070983687": {
+  "pytest_cov": false,
+  "xdist": false,
+  "addopts": "",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/disler__pocket-pick",
+  "tracer_risk": false
+ },
+ "a3226669281": {
+  "pytest_cov": false,
+  "xdist": false,
+  "addopts": "",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/marin-community__levanter",
+  "tracer_risk": false
+ },
+ "a3245070959": {
+  "pytest_cov": false,
+  "xdist": false,
+  "addopts": "",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/marin-community__levanter",
+  "tracer_risk": false
+ },
+ "a3101409173": {
+  "pytest_cov": false,
+  "xdist": true,
+  "addopts": "-s -n 16 -q --tb=short --dist loadgroup --disable-warnings",
+  "cov_in_addopts": false,
+  "n_in_addopts": true,
+  "env": "envs_v2/skypilot-org__skypilot",
+  "tracer_risk": true
+ },
+ "a3184801920": {
+  "pytest_cov": false,
+  "xdist": false,
+  "addopts": "",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/osori__korean-romanizer",
+  "tracer_risk": false
+ },
+ "a3125852505": {
+  "pytest_cov": false,
+  "xdist": false,
+  "addopts": "",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/GodsScion__Auto_job_applier_linkedIn",
+  "tracer_risk": false
+ },
+ "h_mem0ai__mem0_3158": {
+  "pytest_cov": false,
+  "xdist": false,
+  "addopts": "",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/mem0ai__mem0",
+  "tracer_risk": false
+ },
+ "h_mem0ai__mem0_3162": {
+  "pytest_cov": false,
+  "xdist": false,
+  "addopts": "",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/mem0ai__mem0",
+  "tracer_risk": false
+ },
+ "a3203609225": {
+  "pytest_cov": true,
+  "xdist": false,
+  "addopts": "--cov-config=setup.cfg --no-cov-on-fail --cov-report=term-missing:skip-covered --strict-markers",
+  "cov_in_addopts": true,
+  "n_in_addopts": false,
+  "env": "envs_v2/cartography-cncf__cartography",
+  "tracer_risk": true
+ },
+ "h_cartography-cncf__cartography_1690": {
+  "pytest_cov": true,
+  "xdist": false,
+  "addopts": "--cov-config=setup.cfg --no-cov-on-fail --cov-report=term-missing:skip-covered --strict-markers",
+  "cov_in_addopts": true,
+  "n_in_addopts": false,
+  "env": "envs_v2/cartography-cncf__cartography",
+  "tracer_risk": true
+ },
+ "a3070743682": {
+  "pytest_cov": false,
+  "xdist": false,
+  "addopts": "",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/disler__just-prompt",
+  "tracer_risk": false
+ },
+ "a3216213252": {
+  "pytest_cov": false,
+  "xdist": false,
+  "addopts": "",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/roboflow__roboflow-python",
+  "tracer_risk": false
+ },
+ "h_commaai__opendbc_2543": {
+  "pytest_cov": true,
+  "xdist": true,
+  "addopts": "-Werror --strict-config --strict-markers --durations=10 -n auto",
+  "cov_in_addopts": false,
+  "n_in_addopts": true,
+  "env": "envs_v2/commaai__opendbc",
+  "tracer_risk": true
+ },
+ "a3254207207": {
+  "pytest_cov": false,
+  "xdist": false,
+  "addopts": "",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/3rdIteration__btcrecover",
+  "tracer_risk": false
+ },
+ "a3270402787": {
+  "pytest_cov": false,
+  "xdist": false,
+  "addopts": "",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/3rdIteration__btcrecover",
+  "tracer_risk": false
+ },
+ "a3084139320": {
+  "pytest_cov": false,
+  "xdist": false,
+  "addopts": "",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/lidofinance__diffyscan",
+  "tracer_risk": false
+ },
+ "h_coderamp-labs__gitingest_334": {
+  "pytest_cov": false,
+  "xdist": false,
+  "addopts": "",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/coderamp-labs__gitingest",
+  "tracer_risk": false
+ },
+ "h_coderamp-labs__gitingest_352": {
+  "pytest_cov": false,
+  "xdist": false,
+  "addopts": "",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/coderamp-labs__gitingest",
+  "tracer_risk": false
+ },
+ "h_marin-community__marin_940": {
+  "pytest_cov": false,
+  "xdist": true,
+  "addopts": "",
+  "cov_in_addopts": false,
+  "n_in_addopts": false,
+  "env": "envs_v2/marin-community__marin__h_marin-community__marin_940",
+  "tracer_risk": false
+ }
+}

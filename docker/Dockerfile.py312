@@ -1,0 +1,13 @@
+# Image tag used by code/run.py: n4-base:a2-py312
+# Build: docker build -f docker/Dockerfile.py312 -t n4-base:a2-py312 docker
+# Python 3.12 (bookworm) by digest; coverage.py 7.17.3 in an isolated tools venv; non-root user 'runner'.
+FROM python@sha256:4209fae09a3e20afd863e528bfddc235da5fd5977983e1996cd54cc9a72e6267
+RUN python -m venv /opt/tools \
+ && /opt/tools/bin/pip install --no-cache-dir cosmic-ray==8.9.0 coverage==7.17.3 pyyaml==6.0.3 uv==0.9.9 \
+ && /opt/tools/bin/pip freeze > /opt/tools-freeze.txt \
+ && apt-get update && apt-get install -y --no-install-recommends libgl1 libglib2.0-0 libegl1 libopengl0 libgles2 libxkbcommon0 \
+    libfontconfig1 libdbus-1-3 libsm6 libxext6 libxrender1 && rm -rf /var/lib/apt/lists/* \
+ && useradd -m -u 10001 runner \
+ && mkdir -p /src /srcbase /opt/venv /out && chown runner:runner /src /srcbase /opt/venv /out
+USER runner
+WORKDIR /src

@@ -1,0 +1,8 @@
+# code/reproduce.py needs only the Python standard library (3.9+).
+# Figures, tables and analysis:
+numpy
+scipy
+matplotlib
+# Sampling frame (code/frame.py):
+pyarrow
+pandas
